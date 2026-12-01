@@ -20,7 +20,7 @@ Get the latest Windows release from the **[Releases](https://github.com/fadlll/L
 - **Desktop-Pinned Spatial Overlay**  
   Stays pinned to your desktop layer like a Rainmeter widget with selective click-through—empty space never blocks your desktop icons or mouse clicks.
 - **Multi-Source Playback**  
-  Works seamlessly with **Spotify**, **Apple Music**, and other Windows media players, plus includes a **built-in YouTube Music player** with live queue sync.
+  Built for **Spotify Desktop** and a **built-in YouTube Music player** (with live queue sync), plus basic Windows SMTC support for **Apple Music** and other desktop media players.
 - **Visual Modes**  
   Switch between a **3D Cover Flow** carousel, **Continue Playing** queue panel, and **Kinetic Synced Lyrics** powered by LRCLIB.
 - **Lightweight by Design**  
