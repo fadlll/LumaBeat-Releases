@@ -2,8 +2,7 @@
 
 A lightweight Windows desktop music overlay, spatial control dock, and audio-reactive 360° edge visualizer. LumaBeat sits quietly on your desktop, follows your active music player, and stays completely out of your way until you need it.
 
-<!-- Upload screenshot ke repo lalu hapus tanda komentar di bawah -->
-<!-- ![LumaBeat Preview](preview.png) -->
+![LumaBeat Preview](preview.png)
 
 ## Download
 
