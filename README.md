@@ -4,11 +4,8 @@ A lightweight Windows desktop music overlay, live wallpaper engine, spatial cont
 
 ![LumaBeat Ambient Minimalist](ambient.png)
 
-<details>
-  <summary>View Full Immersion Mode Preview</summary>
   <br />
   <img src="immersion.png" alt="LumaBeat Full Immersion" />
-</details>
 
 ## Download
 
