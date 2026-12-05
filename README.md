@@ -2,9 +2,9 @@
 
 A lightweight Windows desktop music overlay, live wallpaper engine, spatial control dock, and audio-reactive 360° edge visualizer. LumaBeat sits quietly on your desktop, follows your active music player, and stays completely out of your way until you need it.
 
-![LumaBeat Ambient Minimalist](assets/ambient.png)
+![LumaBeat Ambient Minimalist](assets/v0.2.0/ambient.png)
 
-![LumaBeat Full Immersion](assets/immersion.png)
+![LumaBeat Full Immersion](assets/v0.2.0/immersion.png)
 
 ## Download
 
